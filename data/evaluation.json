@@ -1,11 +1,11 @@
 {
- "games": 1343,
+ "games": 1370,
  "result": {
   "model": 51.2,
-  "alwaysHome": 43.4
+  "alwaysHome": 43.5
  },
  "brier": {
-  "model": 0.5958,
+  "model": 0.5954,
   "average": 0.6477
  },
  "vsBook": {
@@ -19,25 +19,25 @@
   "over25": {
    "rate": 59.3,
    "average": 0.2413,
-   "model": 0.2377,
-   "raw": 0.2391,
+   "model": 0.2378,
+   "raw": 0.2394,
    "book": 0.2336,
    "modelOnBookGames": 0.2402,
    "bookGames": 1223
   },
   "btts": {
-   "rate": 58.0,
-   "average": 0.2436,
-   "model": 0.2416,
-   "raw": 0.2422
+   "rate": 58.2,
+   "average": 0.2433,
+   "model": 0.2414,
+   "raw": 0.2421
   }
  },
  "half": {
-  "n": 2686,
+  "n": 2740,
   "rate": 30.8,
-  "raw": 0.2047,
-  "calibrated": 0.2048,
-  "average": 0.2131
+  "raw": 0.2043,
+  "calibrated": 0.2045,
+  "average": 0.213
  },
  "betting": {
   "favourite": {
