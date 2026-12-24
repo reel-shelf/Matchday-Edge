@@ -9,11 +9,11 @@
   "average": 0.6474
  },
  "vsBook": {
-  "games": 1130,
+  "games": 1292,
   "modelRight": 50.9,
-  "bookRight": 52.8,
-  "modelBrier": 0.5943,
-  "bookBrier": 0.5803
+  "bookRight": 52.2,
+  "modelBrier": 0.5958,
+  "bookBrier": 0.5844
  },
  "goals": {
   "over25": {
@@ -21,9 +21,9 @@
    "average": 0.2411,
    "model": 0.2375,
    "raw": 0.2391,
-   "book": 0.2308,
-   "modelOnBookGames": 0.2378,
-   "bookGames": 1130
+   "book": 0.2327,
+   "modelOnBookGames": 0.2396,
+   "bookGames": 1292
   },
   "btts": {
    "rate": 58.3,
@@ -41,64 +41,64 @@
  },
  "betting": {
   "favourite": {
-   "bets": 1130,
-   "won": 597,
-   "profit": -71.04,
-   "roi": -6.3
+   "bets": 1292,
+   "won": 675,
+   "profit": -91.57,
+   "roi": -7.1
   },
   "result": {
-   "bets": 281,
-   "won": 104,
-   "profit": -40.14,
-   "roi": -14.3
+   "bets": 317,
+   "won": 121,
+   "profit": -33.59,
+   "roi": -10.6
   },
   "all": {
-   "bets": 721,
-   "won": 337,
-   "profit": -55.53,
-   "roi": -7.7
+   "bets": 800,
+   "won": 376,
+   "profit": -52.25,
+   "roi": -6.5
   },
   "O25": {
-   "bets": 440,
-   "won": 233,
-   "profit": -15.39,
-   "roi": -3.5
+   "bets": 483,
+   "won": 255,
+   "profit": -18.66,
+   "roi": -3.9
   }
  },
  "blended": {
-  "games": 1028,
+  "games": 1181,
   "weights": {
    "result": 0.0,
    "goals": 0.0
   },
-  "right": 53.1,
-  "brier": 0.5792,
-  "bookBrier": 0.579,
-  "modelBrier": 0.593,
+  "right": 52.8,
+  "brier": 0.5842,
+  "bookBrier": 0.5836,
+  "modelBrier": 0.5953,
   "over25": {
-   "blend": 0.231,
-   "book": 0.2307,
-   "model": 0.2376
+   "blend": 0.2332,
+   "book": 0.233,
+   "model": 0.2397
   }
  },
  "bettingBlended": {
   "favourite": {
-   "bets": 1028,
-   "won": 546,
-   "profit": -58.75,
-   "roi": -5.7
+   "bets": 1181,
+   "won": 619,
+   "profit": -79.66,
+   "roi": -6.7
   },
-  "O25": {
-   "bets": 6,
-   "won": 2,
-   "profit": -1.45,
-   "roi": -24.2
+  "result": {
+   "bets": 1,
+   "won": 0,
+   "profit": -1.0,
+   "roi": -100.0
   },
   "all": {
-   "bets": 6,
-   "won": 2,
-   "profit": -1.45,
-   "roi": -24.2
+   "bets": 1,
+   "won": 0,
+   "profit": -1.0,
+   "roi": -100.0
   }
  }
 }
