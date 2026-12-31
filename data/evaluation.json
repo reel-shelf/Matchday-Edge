@@ -9,10 +9,10 @@
   "average": 0.6493
  },
  "vsBook": {
-  "games": 1318,
-  "modelRight": 50.7,
+  "games": 1343,
+  "modelRight": 50.6,
   "bookRight": 52.0,
-  "modelBrier": 0.5969,
+  "modelBrier": 0.5975,
   "bookBrier": 0.586
  },
  "goals": {
@@ -21,9 +21,9 @@
    "average": 0.2416,
    "model": 0.238,
    "raw": 0.2396,
-   "book": 0.2332,
-   "modelOnBookGames": 0.2403,
-   "bookGames": 1318
+   "book": 0.2333,
+   "modelOnBookGames": 0.2402,
+   "bookGames": 1343
   },
   "btts": {
    "rate": 58.1,
@@ -41,51 +41,51 @@
  },
  "betting": {
   "favourite": {
-   "bets": 1318,
-   "won": 686,
-   "profit": -96.92,
-   "roi": -7.4
+   "bets": 1343,
+   "won": 699,
+   "profit": -98.29,
+   "roi": -7.3
   },
   "result": {
-   "bets": 318,
-   "won": 122,
-   "profit": -32.29,
-   "roi": -10.2
+   "bets": 325,
+   "won": 123,
+   "profit": -37.14,
+   "roi": -11.4
   },
   "all": {
-   "bets": 809,
-   "won": 380,
-   "profit": -53.7,
-   "roi": -6.6
+   "bets": 823,
+   "won": 386,
+   "profit": -55.58,
+   "roi": -6.8
   },
   "O25": {
-   "bets": 491,
-   "won": 258,
-   "profit": -21.41,
-   "roi": -4.4
+   "bets": 498,
+   "won": 263,
+   "profit": -18.44,
+   "roi": -3.7
   }
  },
  "blended": {
-  "games": 1207,
+  "games": 1232,
   "weights": {
    "result": 0.0,
    "goals": 0.0
   },
   "right": 52.6,
-  "brier": 0.5859,
-  "bookBrier": 0.5853,
-  "modelBrier": 0.5966,
+  "brier": 0.586,
+  "bookBrier": 0.5854,
+  "modelBrier": 0.5972,
   "over25": {
-   "blend": 0.2338,
-   "book": 0.2336,
-   "model": 0.2404
+   "blend": 0.2339,
+   "book": 0.2337,
+   "model": 0.2403
   }
  },
  "bettingBlended": {
   "favourite": {
-   "bets": 1207,
-   "won": 630,
-   "profit": -85.01,
+   "bets": 1232,
+   "won": 643,
+   "profit": -86.38,
    "roi": -7.0
   },
   "result": {
